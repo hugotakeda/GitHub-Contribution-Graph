@@ -117,14 +117,6 @@
 
   <!-- Cells -->
   
-    <rect x="59" y="57" width="11" height="11" rx="2" ry="2"
-          fill="#161b22" fill-opacity="1">
-      <title>2025-12-10 — 0 commits | No commits</title>
-    </rect>
-    <rect x="59" y="70" width="11" height="11" rx="2" ry="2"
-          fill="#161b22" fill-opacity="1">
-      <title>2025-12-11 — 0 commits | No commits</title>
-    </rect>
     <rect x="59" y="83" width="11" height="11" rx="2" ry="2"
           fill="#161b22" fill-opacity="1">
       <title>2025-12-12 — 0 commits | No commits</title>
@@ -1576,6 +1568,14 @@
     <rect x="735" y="57" width="11" height="11" rx="2" ry="2"
           fill="#161b22" fill-opacity="1">
       <title>2026-12-09 — 0 commits | No commits</title>
+    </rect>
+    <rect x="735" y="70" width="11" height="11" rx="2" ry="2"
+          fill="#161b22" fill-opacity="1">
+      <title>2026-12-10 — 0 commits | No commits</title>
+    </rect>
+    <rect x="735" y="83" width="11" height="11" rx="2" ry="2"
+          fill="#161b22" fill-opacity="1">
+      <title>2026-12-11 — 0 commits | No commits</title>
     </rect>
 
   <!-- Legend -->
