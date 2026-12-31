@@ -101,8 +101,7 @@
   <text x="27" y="105" fill="#555e6b" font-size="9" font-family="monospace">Sat</text>
 
   <!-- Month labels -->
-  <text x="59" y="14" fill="#8b949e" font-size="10" font-family="monospace">Dec</text>
-  <text x="72" y="14" fill="#8b949e" font-size="10" font-family="monospace">Jan</text>
+  <text x="59" y="14" fill="#8b949e" font-size="10" font-family="monospace">Jan</text>
   <text x="124" y="14" fill="#8b949e" font-size="10" font-family="monospace">Feb</text>
   <text x="176" y="14" fill="#8b949e" font-size="10" font-family="monospace">Mar</text>
   <text x="241" y="14" fill="#8b949e" font-size="10" font-family="monospace">Apr</text>
@@ -117,10 +116,6 @@
 
   <!-- Cells -->
   
-    <rect x="59" y="57" width="11" height="11" rx="2" ry="2"
-          fill="#161b22" fill-opacity="1">
-      <title>2025-12-31 — 0 commits | No commits</title>
-    </rect>
     <rect x="59" y="70" width="11" height="11" rx="2" ry="2"
           fill="#161b22" fill-opacity="1">
       <title>2026-01-01 — 0 commits | No commits</title>
@@ -1576,6 +1571,10 @@
     <rect x="735" y="57" width="11" height="11" rx="2" ry="2"
           fill="#161b22" fill-opacity="1">
       <title>2026-12-30 — 0 commits | No commits</title>
+    </rect>
+    <rect x="735" y="70" width="11" height="11" rx="2" ry="2"
+          fill="#161b22" fill-opacity="1">
+      <title>2026-12-31 — 0 commits | No commits</title>
     </rect>
 
   <!-- Legend -->
